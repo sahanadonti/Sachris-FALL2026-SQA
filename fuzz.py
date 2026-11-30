@@ -200,7 +200,12 @@ TARGETS = [
 
 
 def short(x, n=150):
-    s = repr(x)
+    # repr() itself can crash on the deeply nested inputs we generate
+    # (RecursionError on Python 3.11), so guard it.
+    try:
+        s = repr(x)
+    except Exception as e:
+        return f'<input too deeply nested to print: {type(e).__name__}>'
     return s if len(s) <= n else s[:n] + '...'
 
 
