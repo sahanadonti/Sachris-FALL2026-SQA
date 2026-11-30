@@ -1,0 +1,43 @@
+2026-11-19 12:47:26,640 | INFO | scanner.runScanner:649 | === Scanner run started: directory=TEST_ARTIFACTS candidate_files=76 ===
+2026-11-19 12:47:26,657 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/tasks.main.yml
+2026-11-19 12:47:26,668 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/start_vault_temp.yaml
+2026-11-19 12:47:29,671 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/absent.ingress.yaml
+2026-11-19 12:47:30,323 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/no.kind.yaml
+2026-11-19 12:47:30,776 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/keycloak.values.yaml
+2026-11-19 12:47:33,455 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/kubecf.values.yaml
+2026-11-19 12:47:34,419 | WARNING | scanner.scanForSecrets:187 | Hard-coded secret candidate: key=postgresql-user usernames=1 passwords=0 tokens=0
+2026-11-19 12:47:34,419 | WARNING | scanner.scanForSecrets:187 | Hard-coded secret candidate: key=postgresql-password usernames=0 passwords=1 tokens=0
+2026-11-19 12:47:34,420 | WARNING | scanner.scanForSecrets:187 | Hard-coded secret candidate: key=rabbitmq-user usernames=1 passwords=0 tokens=0
+2026-11-19 12:47:34,420 | WARNING | scanner.scanForSecrets:187 | Hard-coded secret candidate: key=rabbitmq-password usernames=0 passwords=1 tokens=0
+2026-11-19 12:47:35,257 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/githooks.yaml
+2026-11-19 12:47:35,378 | ERROR | parser.show_line_for_paths:348 | No JSON path recorded for key=2 in file=TEST_ARTIFACTS/artifact.nfs.server.yaml; line lookup skipped
+2026-11-19 12:47:35,378 | ERROR | parser.show_line_for_paths:348 | No JSON path recorded for key=2 in file=TEST_ARTIFACTS/artifact.nfs.server.yaml; line lookup skipped
+2026-11-19 12:47:36,475 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/reso.app.yml
+2026-11-19 12:47:36,611 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/cluster.svc.v.yaml
+2026-11-19 12:47:36,635 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/helm.stackgres.yaml
+2026-11-19 12:47:38,375 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/sni.values.yaml
+2026-11-19 12:47:39,128 | WARNING | scanner.scanForSecrets:187 | Hard-coded secret candidate: key=user usernames=2 passwords=0 tokens=0
+2026-11-19 12:47:39,129 | WARNING | scanner.scanForSecrets:187 | Hard-coded secret candidate: key=password usernames=0 passwords=1 tokens=0
+2026-11-19 12:47:39,129 | WARNING | scanner.scanForSecrets:187 | Hard-coded secret candidate: key=user usernames=2 passwords=0 tokens=0
+2026-11-19 12:47:39,973 | ERROR | parser.show_line_for_paths:348 | No JSON path recorded for key=2 in file=TEST_ARTIFACTS/cap.sys.yaml; line lookup skipped
+2026-11-19 12:47:39,973 | ERROR | parser.show_line_for_paths:348 | No JSON path recorded for key=2 in file=TEST_ARTIFACTS/cap.sys.yaml; line lookup skipped
+2026-11-19 12:47:40,746 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/nextcloud.values.yaml
+2026-11-19 12:47:40,815 | WARNING | scanner.scanForSecrets:187 | Hard-coded secret candidate: key=password.properties usernames=0 passwords=1 tokens=0
+2026-11-19 12:47:40,815 | WARNING | scanner.scanForSecrets:187 | Hard-coded secret candidate: key=username.properties usernames=1 passwords=0 tokens=0
+2026-11-19 12:47:41,941 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/tango.values.yaml
+2026-11-19 12:47:42,563 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/skampi.values.yaml
+2026-11-19 12:47:43,341 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/fp.concourse.yaml
+2026-11-19 12:47:44,531 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/hello.values.yaml
+2026-11-19 12:47:44,656 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/calico.yaml
+2026-11-19 12:47:44,702 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/bootstrap.debian.yaml
+2026-11-19 12:47:45,255 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/minecraft.values.yaml
+2026-11-19 12:47:45,327 | WARNING | scanner.scanForSecrets:187 | Hard-coded secret candidate: key=password usernames=0 passwords=1 tokens=0
+2026-11-19 12:47:45,327 | WARNING | scanner.scanForSecrets:187 | Hard-coded secret candidate: key=user usernames=1 passwords=0 tokens=0
+2026-11-19 12:47:47,249 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/list.k8s.yml
+2026-11-19 12:47:49,398 | ERROR | parser.show_line_for_paths:348 | No JSON path recorded for key=Unconfined in file=TEST_ARTIFACTS/tp.seccomp.unconfined.yaml; line lookup skipped
+2026-11-19 12:47:49,575 | ERROR | parser.show_line_for_paths:348 | No JSON path recorded for key=2 in file=TEST_ARTIFACTS/multi.doc.yaml; line lookup skipped
+2026-11-19 12:47:49,576 | ERROR | parser.show_line_for_paths:348 | No JSON path recorded for key=2 in file=TEST_ARTIFACTS/multi.doc.yaml; line lookup skipped
+2026-11-19 12:47:50,988 | ERROR | parser.show_line_for_paths:348 | No JSON path recorded for key=1 in file=TEST_ARTIFACTS/host-net-tp.yaml; line lookup skipped
+2026-11-19 12:47:51,586 | ERROR | parser.show_line_for_paths:348 | No JSON path recorded for key=2 in file=TEST_ARTIFACTS/no.secu.nfs.yaml; line lookup skipped
+2026-11-19 12:47:51,586 | ERROR | parser.show_line_for_paths:348 | No JSON path recorded for key=2 in file=TEST_ARTIFACTS/no.secu.nfs.yaml; line lookup skipped
+2026-11-19 12:47:52,887 | INFO | scanner.runScanner:753 | === Scanner run finished: analyzed=56 sarif_results=153 ===

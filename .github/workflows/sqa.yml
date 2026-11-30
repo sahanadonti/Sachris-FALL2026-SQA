@@ -1,0 +1,67 @@
+name: SQA CI - Fuzzing, Forensics, Tests
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  sqa:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-ci.txt
+
+      - name: Install yq (used by parser.show_line_for_paths)
+        run: |
+          sudo wget -qO /usr/local/bin/yq https://github.com/mikefarah/yq/releases/latest/download/yq_linux_amd64
+          sudo chmod +x /usr/local/bin/yq
+          yq --version
+
+      - name: Run unit tests (TEST_PARSING.py)
+        run: python TEST_PARSING.py
+
+      - name: Run fuzzer (fuzz.py)
+        run: python fuzz.py 300 2026
+
+      - name: Run scanner on TEST_ARTIFACTS (produces forensics.log)
+        run: |
+          python main.py TEST_ARTIFACTS > scanner_output.txt
+          tail -n 5 scanner_output.txt
+
+      - name: Forensics summary
+        run: |
+          echo "Total forensic records: $(wc -l < forensics.log)"
+          echo "Warnings: $(grep -c WARNING forensics.log || true)"
+          echo "Errors:   $(grep -c ERROR forensics.log || true)"
+          echo "--- first 10 records ---"
+          head -n 10 forensics.log
+          echo "--- run summary ---"
+          grep "Scanner run" forensics.log
+
+      - name: Upload fuzzing, forensics, and scanner results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sqa-results
+          path: |
+            fuzz_report.csv
+            fuzz.log
+            forensics.log
+            forensics_fuzz.log
+            scanner_output.txt
+            SLIKUBE.sarif
+            TEST_ARTIFACTS/slikube_results.csv

@@ -1,0 +1,22 @@
+2026-11-19 12:47:25,199 | INFO | Fuzz run started: methods=10 iterations=300 seed=2026
+2026-11-19 12:47:25,213 | ERROR | BUG parser.keyMiner -> RecursionError at parser.py:47: maximum recursion depth exceeded | input=({'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k':...
+2026-11-19 12:47:25,312 | INFO | parser.keyMiner finished: crashing_inputs=8/300
+2026-11-19 12:47:25,373 | INFO | parser.getKeyRecursively finished: crashing_inputs=0/300
+2026-11-19 12:47:25,386 | ERROR | BUG parser.getValuesRecursively -> RecursionError at parser.py:86: maximum recursion depth exceeded | input=({'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k':...
+2026-11-19 12:47:25,491 | INFO | parser.getValuesRecursively finished: crashing_inputs=11/300
+2026-11-19 12:47:25,491 | ERROR | BUG parser.checkIfValidHelm -> TypeError at parser.py:136: argument of type 'float' is not iterable | input=(165281.6632843871,)
+2026-11-19 12:47:25,496 | INFO | parser.checkIfValidHelm finished: crashing_inputs=66/300
+2026-11-19 12:47:25,500 | ERROR | BUG parser.getSingleDict4MultiDocs -> IndexError at parser.py:405: list index out of range | input=([{3.14: b'bytes'}, [{39: -1, '^5N#\rJs){': {}, 'helm': -1}], []],)
+2026-11-19 12:47:25,562 | ERROR | BUG parser.getSingleDict4MultiDocs -> TypeError at parser.py:428: unsupported operand type(s) for +: 'NoneType' and 'str' | input=([[{22: [], None: {None: {';UR': True, 3.14: [{'ad=R漢ma=w': -1, 3.14: -283155125, None: 'chart'}, True], '{zCj\x0by': {'wZ漢&b\x0bF': {None: None, 'Xh+...
+2026-11-19 12:47:25,729 | INFO | parser.getSingleDict4MultiDocs finished: crashing_inputs=94/300
+2026-11-19 12:47:25,729 | ERROR | BUG parser.find_json_path_keys -> TypeError at parser.py:274: expected string or bytes-like object, got 'float' | input=({True: '<ev', 'dTO/': [{"ukn%'": {'_Z,\ri': 703143.9560745835, 3.14: {47: False, 46: True, '.github/workflows': (1, 2), True: -1}}}], 8: {True: [['.g...
+2026-11-19 12:47:25,800 | INFO | parser.find_json_path_keys finished: crashing_inputs=120/300
+2026-11-19 12:47:25,814 | ERROR | BUG parser.loadMultiYAML -> TypeError at parser.py:274: expected string or bytes-like object, got 'CommentedKeySeq' | input=('? [a, b]\n: complex-key\n',)
+2026-11-19 12:47:26,028 | INFO | parser.loadMultiYAML finished: crashing_inputs=31/300
+2026-11-19 12:47:26,031 | INFO | scanner.checkIfValidSecret finished: crashing_inputs=0/300
+2026-11-19 12:47:26,185 | INFO | scanner.scanForSecrets finished: crashing_inputs=0/300
+2026-11-19 12:47:26,185 | ERROR | BUG graphtaint.constructHelmString -> TypeError at graphtaint.py:28: can only concatenate str (not "bytes") to str | input=((b'bytes', -240570413, None),)
+2026-11-19 12:47:26,185 | ERROR | BUG graphtaint.constructHelmString -> ValueError at graphtaint.py:26: not enough values to unpack (expected 3, got 2) | input=(((1, 2), nan),)
+2026-11-19 12:47:26,197 | INFO | graphtaint.constructHelmString finished: crashing_inputs=240/300
+2026-11-19 12:47:26,212 | INFO | main.py imports cleanly
+2026-11-19 12:47:26,212 | INFO | Fuzz run finished: unique_bugs=9

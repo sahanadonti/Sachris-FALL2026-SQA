@@ -1,0 +1,300 @@
+2026-11-19 12:47:23,945 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/empty.yml
+2026-11-19 12:47:23,958 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/empty.yml document_count=6
+2026-11-19 12:47:23,970 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/empty.yml parsed_ok=True
+2026-11-19 12:47:23,970 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/multi.doc.yaml
+2026-11-19 12:47:23,979 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/multi.doc.yaml document_count=2
+2026-11-19 12:47:23,987 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/multi.doc.yaml parsed_ok=True
+2026-11-19 12:47:23,988 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/empty.yml
+2026-11-19 12:47:23,998 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/empty.yml document_count=6
+2026-11-19 12:47:24,009 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/empty.yml parsed_ok=True
+2026-11-19 12:47:24,010 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/nginx.deployment.result.yaml
+2026-11-19 12:47:24,016 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/nginx.deployment.result.yaml document_count=1
+2026-11-19 12:47:24,022 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/nginx.deployment.result.yaml parsed_ok=True
+2026-11-19 12:47:24,022 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/nginx.deployment.result.yaml is_valid_k8s=True key_count=68
+2026-11-19 12:47:24,023 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/bootstrap.debian.yaml
+2026-11-19 12:47:24,030 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/bootstrap.debian.yaml document_count=1
+2026-11-19 12:47:24,037 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/bootstrap.debian.yaml parsed_ok=True
+2026-11-19 12:47:24,037 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/bootstrap.debian.yaml is_valid_k8s=False key_count=7
+2026-11-19 12:47:24,037 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/githooks.yaml
+2026-11-19 12:47:24,115 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/githooks.yaml document_count=1
+2026-11-19 12:47:24,197 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/githooks.yaml parsed_ok=True
+2026-11-19 12:47:24,200 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/githooks.yaml is_valid_k8s=False key_count=646
+2026-11-19 12:47:24,200 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/start_vault_temp.yaml
+2026-11-19 12:47:24,204 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/start_vault_temp.yaml document_count=1
+2026-11-19 12:47:24,207 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/start_vault_temp.yaml parsed_ok=True
+2026-11-19 12:47:24,207 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/start_vault_temp.yaml is_valid_k8s=False key_count=4
+2026-11-19 12:47:24,208 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/list.k8s.yml
+2026-11-19 12:47:24,229 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/list.k8s.yml document_count=1
+2026-11-19 12:47:24,253 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/list.k8s.yml parsed_ok=True
+2026-11-19 12:47:24,254 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/list.k8s.yml is_valid_k8s=False key_count=173
+2026-11-19 12:47:24,254 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tasks.main.yml
+2026-11-19 12:47:24,260 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tasks.main.yml document_count=1
+2026-11-19 12:47:24,267 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tasks.main.yml parsed_ok=True
+2026-11-19 12:47:24,267 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/tasks.main.yml is_valid_k8s=False key_count=3
+2026-11-19 12:47:24,267 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/cluster.svc.v.yaml
+2026-11-19 12:47:24,327 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/cluster.svc.v.yaml document_count=1
+2026-11-19 12:47:24,395 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/cluster.svc.v.yaml parsed_ok=True
+2026-11-19 12:47:24,398 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/cluster.svc.v.yaml is_valid_k8s=False key_count=172
+2026-11-19 12:47:24,398 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/reso.app.yml
+2026-11-19 12:47:24,400 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/reso.app.yml document_count=1
+2026-11-19 12:47:24,402 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/reso.app.yml parsed_ok=True
+2026-11-19 12:47:24,403 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/reso.app.yml is_valid_k8s=False key_count=18
+2026-11-19 12:47:24,403 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/no.kind.yaml
+2026-11-19 12:47:24,420 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/no.kind.yaml document_count=1
+2026-11-19 12:47:24,437 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/no.kind.yaml parsed_ok=True
+2026-11-19 12:47:24,438 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/no.kind.yaml is_valid_k8s=False key_count=155
+2026-11-19 12:47:24,438 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-19 12:47:24,461 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml document_count=1
+2026-11-19 12:47:24,483 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml parsed_ok=True
+2026-11-19 12:47:24,484 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-19 12:47:24,504 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml document_count=1
+2026-11-19 12:47:24,525 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml parsed_ok=True
+2026-11-19 12:47:24,526 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-19 12:47:24,546 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml document_count=1
+2026-11-19 12:47:24,567 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml parsed_ok=True
+2026-11-19 12:47:24,568 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-19 12:47:24,589 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml document_count=1
+2026-11-19 12:47:24,609 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml parsed_ok=True
+2026-11-19 12:47:24,610 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-19 12:47:24,630 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml document_count=1
+2026-11-19 12:47:24,651 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml parsed_ok=True
+2026-11-19 12:47:24,652 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-19 12:47:24,673 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml document_count=1
+2026-11-19 12:47:24,694 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml parsed_ok=True
+2026-11-19 12:47:24,695 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-19 12:47:24,715 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml document_count=1
+2026-11-19 12:47:24,737 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml parsed_ok=True
+2026-11-19 12:47:24,738 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-19 12:47:24,758 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml document_count=1
+2026-11-19 12:47:24,780 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml parsed_ok=True
+2026-11-19 12:47:24,781 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-19 12:47:24,801 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml document_count=1
+2026-11-19 12:47:24,820 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml parsed_ok=True
+2026-11-19 12:47:24,821 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-19 12:47:24,837 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml document_count=1
+2026-11-19 12:47:24,853 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml parsed_ok=True
+2026-11-19 12:47:24,854 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml
+2026-11-19 12:47:24,870 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml document_count=1
+2026-11-19 12:47:24,887 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/dataimage.airflowimage.manifests.deployment.yaml parsed_ok=True
+2026-11-19 12:47:26,640 | INFO | scanner.getYAMLFiles:75 | YAML discovery: directory=TEST_ARTIFACTS yaml_files_found=76
+2026-11-19 12:47:26,640 | INFO | scanner.runScanner:649 | === Scanner run started: directory=TEST_ARTIFACTS candidate_files=76 ===
+2026-11-19 12:47:26,640 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tasks.main.yml
+2026-11-19 12:47:26,649 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tasks.main.yml document_count=1
+2026-11-19 12:47:26,656 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tasks.main.yml parsed_ok=True
+2026-11-19 12:47:26,657 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/tasks.main.yml is_valid_k8s=False key_count=3
+2026-11-19 12:47:26,657 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/tasks.main.yml
+2026-11-19 12:47:26,660 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/start_vault_temp.yaml
+2026-11-19 12:47:26,664 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/start_vault_temp.yaml document_count=1
+2026-11-19 12:47:26,667 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/start_vault_temp.yaml parsed_ok=True
+2026-11-19 12:47:26,668 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/start_vault_temp.yaml is_valid_k8s=False key_count=4
+2026-11-19 12:47:26,668 | WARNING | scanner.runScanner:743 | Skipped invalid YAML: file=TEST_ARTIFACTS/start_vault_temp.yaml
+2026-11-19 12:47:26,671 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,680 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,691 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,692 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:26,707 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,708 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,717 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,723 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,723 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:26,723 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,728 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,734 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,734 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:26,734 | INFO | scanner.scanSingleManifest:256 | Single manifest scan started: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_k8s=True
+2026-11-19 12:47:26,734 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,739 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,745 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,745 | INFO | graphtaint.mineSecretGraph:108 | Secret taint graph: file=TEST_ARTIFACTS/fp.no.reso10.yaml hierarchy_entries=0 template_matches=0 valid_taints=0
+2026-11-19 12:47:26,745 | INFO | scanner.scanSingleManifest:334 | Single manifest scan finished: file=TEST_ARTIFACTS/fp.no.reso10.yaml secret_keys=0 template_matches=0 valid_taints=0
+2026-11-19 12:47:26,745 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,750 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,756 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,756 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:26,756 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,761 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,767 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,767 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,772 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,777 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,778 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:26,778 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,783 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,788 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,788 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,794 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,799 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,799 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:26,799 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,804 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,810 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,810 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,815 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,820 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,821 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:26,821 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,826 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,831 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,832 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,837 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,846 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,846 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:26,846 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,851 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,857 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,857 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,862 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,867 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,868 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:26,868 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,873 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,878 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,879 | INFO | parser.show_line_for_paths:341 | Line lookup requested: file=TEST_ARTIFACTS/fp.no.reso10.yaml key=spec
+2026-11-19 12:47:26,885 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,894 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,903 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,903 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:26,903 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,912 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,922 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,922 | INFO | parser.show_line_for_paths:341 | Line lookup requested: file=TEST_ARTIFACTS/fp.no.reso10.yaml key=spec
+2026-11-19 12:47:26,928 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,933 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,938 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,939 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:26,939 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,944 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,950 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,950 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,955 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,964 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,964 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:26,964 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,969 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,975 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,975 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,980 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,986 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,986 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:26,986 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:26,991 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:26,996 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:26,997 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:27,002 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:27,008 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:27,008 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:27,008 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:27,014 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:27,019 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:27,019 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:27,025 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:27,031 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:27,031 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:27,031 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:27,036 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:27,041 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:27,042 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:27,047 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:27,054 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:27,054 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:27,055 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:27,061 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:27,066 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:27,066 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:27,072 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:27,078 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:27,079 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:27,079 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:27,084 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:27,092 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:27,093 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:27,104 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:27,115 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:27,116 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:27,116 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:27,123 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:27,130 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:27,130 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:27,137 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:27,145 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:27,146 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/fp.no.reso10.yaml is_valid_k8s=True key_count=71
+2026-11-19 12:47:27,146 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/fp.no.reso10.yaml
+2026-11-19 12:47:27,153 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/fp.no.reso10.yaml document_count=3
+2026-11-19 12:47:27,162 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/fp.no.reso10.yaml parsed_ok=True
+2026-11-19 12:47:27,167 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,192 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,220 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,222 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/tp.host.net2.yaml is_valid_k8s=True key_count=228
+2026-11-19 12:47:27,249 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,249 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,270 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,293 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,294 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/tp.host.net2.yaml is_valid_k8s=True key_count=228
+2026-11-19 12:47:27,294 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,316 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,338 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,339 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/tp.host.net2.yaml is_valid_k8s=True key_count=228
+2026-11-19 12:47:27,339 | INFO | scanner.scanSingleManifest:256 | Single manifest scan started: file=TEST_ARTIFACTS/tp.host.net2.yaml is_k8s=True
+2026-11-19 12:47:27,339 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,361 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,384 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,385 | INFO | graphtaint.mineSecretGraph:108 | Secret taint graph: file=TEST_ARTIFACTS/tp.host.net2.yaml hierarchy_entries=0 template_matches=0 valid_taints=0
+2026-11-19 12:47:27,385 | INFO | scanner.scanSingleManifest:334 | Single manifest scan finished: file=TEST_ARTIFACTS/tp.host.net2.yaml secret_keys=0 template_matches=0 valid_taints=0
+2026-11-19 12:47:27,385 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,407 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,429 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,431 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/tp.host.net2.yaml is_valid_k8s=True key_count=228
+2026-11-19 12:47:27,431 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,453 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,484 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,486 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,509 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,530 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,531 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/tp.host.net2.yaml is_valid_k8s=True key_count=228
+2026-11-19 12:47:27,531 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,554 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,575 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,576 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,596 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,617 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,618 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/tp.host.net2.yaml is_valid_k8s=True key_count=228
+2026-11-19 12:47:27,618 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,638 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,659 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,660 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,680 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,700 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,701 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/tp.host.net2.yaml is_valid_k8s=True key_count=228
+2026-11-19 12:47:27,702 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,721 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,742 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,743 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,763 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,783 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,784 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/tp.host.net2.yaml is_valid_k8s=True key_count=228
+2026-11-19 12:47:27,784 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,807 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,827 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,828 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,848 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,868 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,870 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/tp.host.net2.yaml is_valid_k8s=True key_count=228
+2026-11-19 12:47:27,870 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,889 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,911 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,911 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,932 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,953 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,954 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/tp.host.net2.yaml is_valid_k8s=True key_count=228
+2026-11-19 12:47:27,954 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:27,974 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:27,994 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:27,995 | INFO | parser.show_line_for_paths:341 | Line lookup requested: file=TEST_ARTIFACTS/tp.host.net2.yaml key=spec
+2026-11-19 12:47:28,002 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:28,022 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:28,042 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:28,043 | INFO | parser.checkIfValidK8SYaml:112 | K8S validity check: file=TEST_ARTIFACTS/tp.host.net2.yaml is_valid_k8s=True key_count=228
+2026-11-19 12:47:28,043 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml
+2026-11-19 12:47:28,063 | INFO | parser.loadMultiYAML:194 | Loaded documents: file=TEST_ARTIFACTS/tp.host.net2.yaml document_count=1
+2026-11-19 12:47:28,084 | INFO | parser.checkParseError:170 | Parse check: file=TEST_ARTIFACTS/tp.host.net2.yaml parsed_ok=True
+2026-11-19 12:47:28,084 | INFO | parser.loadMultiYAML:176 | Loading multi-document YAML: file=TEST_ARTIFACTS/tp.host.net2.yaml

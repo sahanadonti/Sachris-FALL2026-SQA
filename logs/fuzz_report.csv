@@ -1,0 +1,10 @@
+method,exception,location,count,message,sample_input
+parser.keyMiner,RecursionError,parser.py:47,8,maximum recursion depth exceeded,({'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k':...
+parser.getValuesRecursively,RecursionError,parser.py:86,11,maximum recursion depth exceeded,({'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k': {'k':...
+parser.checkIfValidHelm,TypeError,parser.py:136,66,argument of type 'float' is not iterable,"(165281.6632843871,)"
+parser.getSingleDict4MultiDocs,IndexError,parser.py:405,90,list index out of range,"([{3.14: b'bytes'}, [{39: -1, '^5N#\rJs){': {}, 'helm': -1}], []],)"
+parser.getSingleDict4MultiDocs,TypeError,parser.py:428,4,unsupported operand type(s) for +: 'NoneType' and 'str',"([[{22: [], None: {None: {';UR': True, 3.14: [{'ad=R漢ma=w': -1, 3.14: -283155125, None: 'chart'}, True], '{zCj\x0by': {'wZ漢&b\x0bF': {None: None, 'Xh+..."
+parser.find_json_path_keys,TypeError,parser.py:274,120,"expected string or bytes-like object, got 'float'","({True: '<ev', 'dTO/': [{""ukn%'"": {'_Z,\ri': 703143.9560745835, 3.14: {47: False, 46: True, '.github/workflows': (1, 2), True: -1}}}], 8: {True: [['.g..."
+parser.loadMultiYAML,TypeError,parser.py:274,31,"expected string or bytes-like object, got 'CommentedKeySeq'","('? [a, b]\n: complex-key\n',)"
+graphtaint.constructHelmString,TypeError,graphtaint.py:28,116,"can only concatenate str (not ""bytes"") to str","((b'bytes', -240570413, None),)"
+graphtaint.constructHelmString,ValueError,graphtaint.py:26,124,"not enough values to unpack (expected 3, got 2)","(((1, 2), nan),)"
